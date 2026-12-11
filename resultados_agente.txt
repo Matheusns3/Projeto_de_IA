@@ -1,0 +1,19 @@
+AVALIACAO DO AGENTE (300 estouros sorteados)
+Modelo de previsao: Regressao Logistica
+
+1. Previsao de quem fica sem agua (aos 30 min, sem o agente)
+   precisao 86.7% | recall 87.0%
+
+2. Localizacao do estouro
+   cano certo: 89.0% | vazamento contido: 92.7% | tentativas em media: 1.18
+   nos estouros que causam falta (204): cano certo 90.7%, contido 95.1%
+
+3. Re-roteamento (Dijkstra)
+   dependentes cortados pela valvula: 3954 | voltaram a ter agua: 3366 (85.1%)
+
+4. Caminhao-pipa
+   estouros em que precisou atender mais que a esquina isolada: 9.3%
+   A* expandiu 12958 esquinas, Dijkstra 49646 (74% a menos com o A*)
+
+Esquinas sem agua por estouro (media)
+   sem o agente: 11.6 | com o agente: 1.7

@@ -1,0 +1,47 @@
+RESULTADOS DO MODELO (dados de teste)
+Linhas de treino: 127500 | de teste: 42500 | cenarios de teste: 125
+Esquinas que ficam sem agua no teste: 1073 (2.5%)
+
+                              precisao  recall    f1  roc_auc  acertou_falta (VP)  alarme_falso (FP)  nao_viu_falta (FN)  acertou_normal (VN)
+modelo                                                                                                                                       
+Regra simples (queda >= 22%)     0.846   0.859 0.853      NaN                 922                168                 151                41259
+Regressao Logistica              0.831   0.864 0.847    0.998                 927                189                 146                41238
+Random Forest                    0.866   0.855 0.860    0.998                 917                142                 156                41285
+
+Limiar da Regressao Logistica: 0.971 | da Random Forest: 0.859
+
+Peso de cada coluna na Regressao Logistica (maior = mais importante):
+queda_pct            3.617
+queda               -2.355
+pressao_min2        -1.596
+pressao_normal       1.262
+pressao_min1        -0.900
+velocidade_queda     0.830
+pressao_min3         0.763
+dependentes         -0.679
+queda_pai            0.675
+queda_vizinhos       0.494
+profundidade        -0.395
+dist_reservatorio    0.355
+consumo_horario     -0.106
+densidade           -0.054
+falhas_anteriores    0.003
+
+Importancia de cada coluna na Random Forest:
+velocidade_queda    0.196
+queda_pct           0.186
+queda               0.181
+queda_pai           0.137
+queda_vizinhos      0.137
+pressao_min3        0.066
+pressao_min2        0.045
+pressao_min1        0.032
+dist_reservatorio   0.007
+profundidade        0.004
+pressao_normal      0.003
+consumo_horario     0.002
+dependentes         0.002
+densidade           0.001
+falhas_anteriores   0.000
+
+Modelo salvo para o agente: Regressao Logistica -> c:\Users\Matheus\Documents\WorksUFS\Projeto IA-20261206T174127Z-1-001\Projeto IA\modelo_falta_agua.joblib
